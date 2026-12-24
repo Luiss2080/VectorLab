@@ -30,6 +30,16 @@ VectorLab es una aplicación **frontend** (React + Zustand + SVG nativo) para di
 
 <sub>Captura real de la app en ejecución local, con figuras de ejemplo cargadas.</sub>
 
+### 📱 Más capturas
+
+El dibujo de la casa se precargó como dato de ejemplo; el trazo se hizo con el lápiz. Pulsa una imagen para verla en grande.
+
+| | |
+|:---:|:---:|
+| <a href="docs/screenshots/figura-seleccionada.png"><img src="docs/screenshots/figura-seleccionada.png" alt="Dibujo de una casa con el círculo del árbol seleccionado y sus propiedades" width="420" /></a><br /><sub>Figura seleccionada: color, opacidad, posición, radio y capas</sub> | <a href="docs/screenshots/menu-contextual.png"><img src="docs/screenshots/menu-contextual.png" alt="Menú contextual con Duplicar, Traer al Frente, Enviar al Fondo y Eliminar" width="420" /></a><br /><sub>Menú contextual con el botón derecho</sub> |
+| <a href="docs/screenshots/dibujo-libre.png"><img src="docs/screenshots/dibujo-libre.png" alt="Trazo azul a mano alzada sobre el dibujo de la casa" width="420" /></a><br /><sub>Trazo libre con el lápiz</sub> | <a href="docs/screenshots/exportar.png"><img src="docs/screenshots/exportar.png" alt="Ventana Exportar Lienzo con SVG, PNG y JSON" width="420" /></a><br /><sub>Exportación a SVG, PNG o JSON</sub> |
+| <a href="docs/screenshots/manual-rapido.png"><img src="docs/screenshots/manual-rapido.png" alt="Ventana Manual Rápido con las herramientas básicas" width="420" /></a><br /><sub>Manual rápido integrado</sub> |  |
+
 ## ✨ Características
 
 | Característica | Detalle |
@@ -108,6 +118,8 @@ npm run test     # vitest run
 
 ## 🚧 Lo que todavía no existe
 
+- **No se puede volver a cargar un JSON exportado**, aunque la ventana de exportación diga que sirve «para cargarlo después»: no hay función de importar.
+- **No está adaptada a móvil:** a 390 px los paneles se superponen y tapan el lienzo.
 - **Sin cuentas ni nube:** `AuthModal` no envía nada a ningún servidor; "Iniciar sesión" y "Continuar con Github" no hacen nada.
 - **Colaboración experimental:** usa una sala fija (`figuras-vectoriales-room`) y servidores de señalización públicos codificados en el código (`wss://signaling.yjs.dev` y uno en herokuapp, que pueden no estar disponibles). Cualquiera que abra la app en esa sala comparte el lienzo; no hay salas privadas, permisos ni cursores. Cada cambio reemplaza el arreglo completo de figuras, por lo que ediciones simultáneas pueden pisarse.
 - Los identificadores de figura se generan con `Date.now()`; dos creaciones en el mismo milisegundo podrían colisionar.
