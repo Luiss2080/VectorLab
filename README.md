@@ -14,9 +14,10 @@
   <p>
     <a href="#-inicio-rápido">Inicio rápido</a> ·
     <a href="#-características">Características</a> ·
-    <a href="#-arquitectura">Arquitectura</a> ·
+    <a href="#️-arquitectura">Arquitectura</a> ·
     <a href="#-pruebas">Pruebas</a> ·
-    <a href="#-lo-que-todavía-no-existe">Limitaciones</a>
+    <a href="#-lo-que-todavía-no-existe">Limitaciones</a> ·
+    <a href="#-contribuir">Contribuir</a>
   </p>
 </div>
 
@@ -34,11 +35,22 @@ VectorLab es una aplicación **frontend** (React + Zustand + SVG nativo) para di
 
 El dibujo de la casa se precargó como dato de ejemplo; el trazo se hizo con el lápiz. Pulsa una imagen para verla en grande.
 
-| | |
-|:---:|:---:|
-| <a href="docs/screenshots/figura-seleccionada.png"><img src="docs/screenshots/figura-seleccionada.png" alt="Dibujo de una casa con el círculo del árbol seleccionado y sus propiedades" width="420" /></a><br /><sub>Figura seleccionada: color, opacidad, posición, radio y capas</sub> | <a href="docs/screenshots/menu-contextual.png"><img src="docs/screenshots/menu-contextual.png" alt="Menú contextual con Duplicar, Traer al Frente, Enviar al Fondo y Eliminar" width="420" /></a><br /><sub>Menú contextual con el botón derecho</sub> |
-| <a href="docs/screenshots/dibujo-libre.png"><img src="docs/screenshots/dibujo-libre.png" alt="Trazo azul a mano alzada sobre el dibujo de la casa" width="420" /></a><br /><sub>Trazo libre con el lápiz</sub> | <a href="docs/screenshots/exportar.png"><img src="docs/screenshots/exportar.png" alt="Ventana Exportar Lienzo con SVG, PNG y JSON" width="420" /></a><br /><sub>Exportación a SVG, PNG o JSON</sub> |
-| <a href="docs/screenshots/manual-rapido.png"><img src="docs/screenshots/manual-rapido.png" alt="Ventana Manual Rápido con las herramientas básicas" width="420" /></a><br /><sub>Manual rápido integrado</sub> |  |
+<table>
+  <tr>
+    <td align="center" valign="top" width="100%"><a href="docs/screenshots/figura-seleccionada.png"><img src="docs/screenshots/figura-seleccionada.png" width="100%" alt="Dibujo de una casa con el círculo del árbol seleccionado y sus propiedades" /></a><br /><sub>Figura seleccionada: color, opacidad, posición, radio y capas</sub></td>
+  </tr>
+</table>
+
+<table>
+  <tr>
+    <td align="center" valign="top" width="50%"><a href="docs/screenshots/menu-contextual.png"><img src="docs/screenshots/menu-contextual.png" width="100%" alt="Menú contextual con Duplicar, Traer al Frente, Enviar al Fondo y Eliminar" /></a><br /><sub>Menú contextual con el botón derecho</sub></td>
+    <td align="center" valign="top" width="50%"><a href="docs/screenshots/dibujo-libre.png"><img src="docs/screenshots/dibujo-libre.png" width="100%" alt="Trazo azul a mano alzada sobre el dibujo de la casa" /></a><br /><sub>Trazo libre con el lápiz</sub></td>
+  </tr>
+  <tr>
+    <td align="center" valign="top" width="50%"><a href="docs/screenshots/exportar.png"><img src="docs/screenshots/exportar.png" width="100%" alt="Ventana Exportar Lienzo con SVG, PNG y JSON" /></a><br /><sub>Exportación a SVG, PNG o JSON</sub></td>
+    <td align="center" valign="top" width="50%"><a href="docs/screenshots/manual-rapido.png"><img src="docs/screenshots/manual-rapido.png" width="100%" alt="Ventana Manual Rápido con las herramientas básicas" /></a><br /><sub>Manual rápido integrado</sub></td>
+  </tr>
+</table>
 
 ## ✨ Características
 
@@ -115,6 +127,12 @@ npm run test     # vitest run
 ## 🧪 Pruebas
 
 `npm run test` ejecuta **11 pruebas** en 3 archivos (Vitest + Testing Library, entorno jsdom): el store del lienzo (5), la barra de herramientas (3) y el `ErrorBoundary` (3). El CI (`.github/workflows/ci.yml`) corre lint, build y tests con Node 22. **No** hay pruebas de `CanvasArea`, exportación ni colaboración.
+
+## 🔒 Seguridad
+
+- **La colaboración usa una sala fija y pública** (`figuras-vectoriales-room`): cualquiera que abra la app a la vez puede ver y cambiar tu lienzo. No dibujes nada confidencial.
+- La conexión pasa por servidores de señalización externos. No hay cuentas, permisos ni salas privadas.
+- Los problemas de seguridad se informan según la [política de seguridad](SECURITY.md).
 
 ## 🚧 Lo que todavía no existe
 
